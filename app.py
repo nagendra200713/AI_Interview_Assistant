@@ -5,7 +5,6 @@ st.set_page_config(page_title="💛AI_INTERVIEW_ASSIST💛")
 st.title("💛AI_INTERVIEW_ASSIST💛")
 st.caption ("NagendraKumar")
 
-search = st.text_input("Enter your search keyword")
 role=st.selectbox("JOB_ROLE😎",
                   ["Python devloper",
                    "Java developer",
@@ -13,7 +12,7 @@ role=st.selectbox("JOB_ROLE😎",
                   "Full stack developer"])
 key =st.secrets["GROQ_API_KEY"]
 client=Groq(api_key=key)
-prompt ="Generate 5 interview question and full roadmap  for the role of " + role
+prompt =st.text_input("Enter your search keyword"+ role) 
 
 if st.button("Generate reponse"):
   response=client.chat.completions.create(
