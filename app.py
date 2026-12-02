@@ -5,14 +5,14 @@ st.set_page_config(page_title="💛AI_INTERVIEW_ASSIST💛")
 st.title("💛AI_INTERVIEW_ASSIST💛")
 st.caption ("NagendraKumar")
 
-# role=st.selectbox("JOB_ROLE😎",
-#                   ["Python devloper",
-#                    "Java developer",
-#                    "Data analyst",
-#                   "Full stack developer"])
+role=st.selectbox("JOB_ROLE😎",
+                  ["Python devloper",
+                   "Java developer",
+                   "Data analyst",
+                  "Full stack developer"])
 key =st.secrets["GROQ_API_KEY"]
 client=Groq(api_key=key)
-prompt =st.text_input("Enter your search keyword") #+ role
+prompt = "Interview based 5 Questions for this"+ role
 
 if st.button("Generate reponse"):
   response=client.chat.completions.create(
@@ -30,41 +30,5 @@ if st.button("Generate reponse"):
   st.write(output)
 
 
-st.markdown("""
-<style>
 
-/* Main background */
-.stApp {
-    background-color: #101827;
-}
-
-/* Main title */
-h1 {
-    color: #00D4FF;
-    text-align: center;
-    font-size: 40px;
-}
-
-/* Search box */
-.stTextInput input {
-    background-color: white;
-    color: black;
-    border-radius: 10px;
-}
-
-/* Buttons */
-.stButton button {
-    background-color: #007BFF;
-    color: white;
-    border-radius: 10px;
-    border: none;
-}
-
-/* Text */
-p {
-    color: white;
-}
-
-</style>
-""", unsafe_allow_html=True)
 
