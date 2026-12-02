@@ -10,7 +10,7 @@ role=st.selectbox("JOB_ROLE😎",
                    "Java developer",
                    "Data analyst",
                   "Full stack developer"])
-key =st.secrets("GROQ_API_KEY")
+key =st.secrets["GROQ_API_KEY"]
 client=Groq(api_key=key)
 prompt ="Generate 5 interview question for the role of " + role
 
