@@ -5,11 +5,11 @@ st.set_page_config(page_title="💛AI_INTERVIEW_ASSIST💛")
 st.title("💛AI_INTERVIEW_ASSIST💛")
 st.caption ("NagendraKumar")
 
-role=st.selectbox("JOB_ROLE😎",
-                  ["Python devloper",
-                   "Java developer",
-                   "Data analyst",
-                  "Full stack developer"])
+# role=st.selectbox("JOB_ROLE😎",
+#                   ["Python devloper",
+#                    "Java developer",
+#                    "Data analyst",
+#                   "Full stack developer"])
 key =st.secrets["GROQ_API_KEY"]
 client=Groq(api_key=key)
 prompt =st.text_input("Enter your search keyword"+ role) 
