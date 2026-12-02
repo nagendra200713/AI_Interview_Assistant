@@ -5,6 +5,7 @@ st.set_page_config(page_title="💛AI_INTERVIEW_ASSIST💛")
 st.title("💛AI_INTERVIEW_ASSIST💛")
 st.caption ("NagendraKumar")
 
+search = st.text_input("Enter your search keyword")
 role=st.selectbox("JOB_ROLE😎",
                   ["Python devloper",
                    "Java developer",
