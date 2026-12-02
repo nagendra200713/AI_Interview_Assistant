@@ -12,7 +12,7 @@ st.caption ("NagendraKumar")
 #                   "Full stack developer"])
 key =st.secrets["GROQ_API_KEY"]
 client=Groq(api_key=key)
-prompt =st.text_input("Enter your search keyword"+ role) 
+prompt =st.text_input("Enter your search keyword") #+ role
 
 if st.button("Generate reponse"):
   response=client.chat.completions.create(
