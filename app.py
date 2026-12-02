@@ -12,7 +12,7 @@ role=st.selectbox("JOB_ROLE😎",
                   "Full stack developer"])
 key =st.secrets["GROQ_API_KEY"]
 client=Groq(api_key=key)
-prompt ="Generate 5 interview question for the role of " + role
+prompt ="Generate 5 interview question and full roadmap  for the role of " + role
 
 if st.button("Generate reponse"):
   response=client.chat.completions.create(
