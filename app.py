@@ -28,3 +28,43 @@ if st.button("Generate reponse"):
     temperature=0.7 )
   output=response.choices[0].message.content
   st.write(output)
+
+
+st.markdown("""
+<style>
+
+/* Main background */
+.stApp {
+    background-color: #101827;
+}
+
+/* Main title */
+h1 {
+    color: #00D4FF;
+    text-align: center;
+    font-size: 40px;
+}
+
+/* Search box */
+.stTextInput input {
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+}
+
+/* Buttons */
+.stButton button {
+    background-color: #007BFF;
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+/* Text */
+p {
+    color: white;
+}
+
+</style>
+""", unsafe_allow_html=True)
+
