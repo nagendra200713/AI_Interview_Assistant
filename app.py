@@ -18,6 +18,7 @@ NAME=st.sidebar.text_input ("Name:")
 AGE=st.sidebar.number_input("Age")
 COLLEGE=st.sidebar.text_input("College")
 
+
 Client= Groq(api_key=my_key)
 
 prompt = level + "level Interview based 5 Questions for this" + role 
@@ -34,7 +35,7 @@ if st.button("Generate reponse"):
        "content":prompt
               }],
     temperature=0.7 )
-  output=response.choices[0].message.content
+  output=st.spinner(response.choices[0].message.content)
   st.write(output)
 
 
