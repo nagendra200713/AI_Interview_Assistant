@@ -50,7 +50,7 @@ prompt = level + "level Interview based 5 Questions for this" + role
 models = st.sidebar.radio ("AI_MODEL🤖",
                            ["OPEN_AI",
                             "QWEN_AI",
-                            "OPEN_AI_1"
+                            "META"
                            ]) 
 Model={
   "OPEN_AI":"openai/gpt-oss-120b",
