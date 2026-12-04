@@ -53,8 +53,8 @@ models = st.sidebar.radio ("AI_MODEL🤖",
                            # "OPEN_AI_1"
                            ]) 
 Model={
-  "OPEN_AI:openai/gpt-oss-120b",
-  "QWEN_AI:qwen/qwen3.8-27b"
+  "OPEN_AI":"openai/gpt-oss-120b",
+  "QWEN_AI":"qwen/qwen3.8-27b"
  # "OPEN_AI_1:  "
   
 }
@@ -63,7 +63,7 @@ if st.button("Generate reponse"):
   with st.spinner("Loading...🏃🏃"):
     response=Client.chat.completions.create(
      
-      model =models[Model],
+      model =Model[models],
       
  # Ai content iruku 😒🙄  
       messages =[{
