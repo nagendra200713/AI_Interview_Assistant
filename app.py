@@ -20,7 +20,7 @@ with st.sidebar.expander("👤 Your Profile", expanded=False):
   NAME =st.text_input("Name")
   AGE=st.number_input("Age")
   COLLEGE=st.text_input("College")
-  YEAR=st.selectbaox("Year📅",
+  YEAR=st.selectbox("Year📅",
                     ["1st","2nd","3rd","4th"])
   INTRO=st.text_input("Intro")
   
