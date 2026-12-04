@@ -14,11 +14,11 @@ level=st.selectbox("Level🥷",
                    ["Beginner",
                     "Intermediate",
                     "Advanced"])
-#sidebar
+#sidebar tap1 
 with st.sidebar.expander("👤 Your Profile", expanded=False):
   st.subheader("personal details")
   NAME =st.text_input("Name")
-  AGE=st.number_input("Age")
+  AGE=st.text_input("Age")
   COLLEGE=st.text_input("College")
   YEAR=st.selectbox("Year📅",
                     ["1st","2nd","3rd","4th"])
@@ -31,8 +31,13 @@ with st.sidebar.expander("👤 Your Profile", expanded=False):
     st.write("College:",COLLEGE)
     st.write("Year:",YEAR)
     st.write("Introduction For yourself",INTRO)
+#tap 2
+with st.sidebar.expander("📋Project_Description", expanded=False):
+  st.subheader("Project_details")
+  Title=st.text_input("Project_title")
 
-#Project_Description=st.sidebar.text_input("Project_Description")
+if st.button("Save"):
+  st.write("Title:",Title)
 
 Client= Groq(api_key=my_key)
 
