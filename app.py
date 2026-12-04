@@ -40,8 +40,9 @@ with st.sidebar.expander("📋Project_Description", expanded=False):
 if st.button("Save"):
   st.write("Title:", Project_Title)
   st.write("Explanation", Explanation)
-
-Client= Groq(api_key=my_key)
+  
+key = st.secrets["GROQ_API_KEY"]
+Client= Groq(api_key = key)
 
 prompt = level + "level Interview based 5 Questions for this" + role 
 
