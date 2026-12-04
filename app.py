@@ -62,9 +62,7 @@ Model={
 if st.button("Generate reponse"):
   with st.spinner("Loading...🏃🏃"):
     response=Client.chat.completions.create(
-     
-      model =Model[models],
-      
+      model =Model[models],   
  # Ai content iruku 😒🙄  
       messages =[{
         "role":"system",
