@@ -18,6 +18,7 @@ level=st.selectbox("Level🥷",
 
 
 Client= Groq(api_key=my_key)
+
 prompt = level + "level Interview based 5 Questions for this" + role 
 
 if st.button("Generate reponse"):
