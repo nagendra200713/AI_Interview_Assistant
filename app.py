@@ -38,8 +38,8 @@ with st.sidebar.expander("📋Project_Description", expanded=False):
   Explanation=st.text_input("Explain your project")
 
 if st.button("Save"):
-  st.write("Title:", Project_Title)
-  st.write("Explanation", Explanation)
+#  st.write("Title:", Project_Title)
+ # st.write("Explanation", Explanation)
   
 key = st.secrets["GROQ_API_KEY"]
 Client= Groq(api_key = key)
