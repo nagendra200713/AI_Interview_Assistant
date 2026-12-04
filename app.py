@@ -18,7 +18,7 @@ level=st.selectbox("Level🥷",
 NAME=st.sidebar.text_input ("Name:"),
 AGE=st.sidebar.number_input("Age"),
 COLLEGE=st.sidebar.text_input("College")
-Project_Description=st.text_input("Project_Description")
+Project_Description=st.sidebar.text_input("Project_Description")
 
 Client= Groq(api_key=my_key)
 
