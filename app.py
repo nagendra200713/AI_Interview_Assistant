@@ -46,11 +46,12 @@ Client= Groq(api_key = key)
 
 prompt = level + "level Interview based 5 Questions for this" + role 
 
-if st.button("Generate reponse"):
-  response=client.chat.completions.create(
-    model = st.selectbox ("AI_MODEL🤖",
+models = st.sidebar.radio ("AI_MODEL🤖",
                           ["openai/gpt-oss-120b",
                           "qwen/qwen3.8-27b"])
+if st.button("Generate reponse"):
+  response=client.chat.completions.create(
+    model = "models"
     
     messages =[{
       "role":"system",
