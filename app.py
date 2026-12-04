@@ -14,7 +14,7 @@ level=st.selectbox("Level🥷",
                    ["Beginner",
                     "Intermediate",
                     "Advanced"])
-:1=st.sidebar.selectbox("PROFILE",
+tap:1=st.sidebar.selectbox("PROFILE",
                  ["Name",
                  "No_Year",
                  "Collage_Name"])
