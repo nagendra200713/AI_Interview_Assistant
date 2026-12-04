@@ -55,7 +55,7 @@ models = st.sidebar.radio ("AI_MODEL🤖",
 Model={
   "OPEN_AI":"openai/gpt-oss-120b",
   "QWEN_AI":"qwen/qwen3.8-27b",
-  "OPEN_AI_1":"openai/gpt-oss-20b"
+  "META":"meta-llama/llama-prompt-guard-2-22m"
   
 }
 #button iruku......
