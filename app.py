@@ -34,10 +34,12 @@ with st.sidebar.expander("👤 Your Profile", expanded=False):
 #tap 2
 with st.sidebar.expander("📋Project_Description", expanded=False):
   st.subheader("Project_details")
-  Title=st.text_input("Project_title")
+  Project_Title=st.text_input("Project_title")
+  Explanation=st.text_input("Explain your project")
 
 if st.button("Save"):
-  st.write("Title:",Title)
+  st.write("Title:", Project_Title)
+  st.write("Explanation", Explanation)
 
 Client= Groq(api_key=my_key)
 
