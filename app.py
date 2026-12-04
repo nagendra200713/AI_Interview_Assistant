@@ -16,11 +16,12 @@ level=st.selectbox("Level🥷",
                     "Advanced"])
 #sidebar tap1 iruku.....
 with st.sidebar.expander("👤 Your Profile", expanded=False):
+    st.write("Intro: Hi Everyone ")
     st.write("Name:Nagendrakumar A")
-    # st.write("Age:19")
-    # st.write("College:Sethu Institue of technology")
-    # st.write("Year:3rd-year")
-    # st.write("Introduction For yourself")
+    st.write("Age:19")
+    st.write("College:Sethu Institue of technology")
+    st.write("Year:3rd-year")
+  
 #tap 2 iruku......
 with st.sidebar.expander("📋Project_Description", expanded=False):
   st.subheader("Project_details")
