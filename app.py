@@ -26,11 +26,11 @@ with st.sidebar.expander("👤 Your Profile", expanded=False):
   
 
   if st.button("Save"):
-    st.write("Name:" NAME)
-    st.write("Age:" AGE)
-    st.write("College:" COLLEGE)
-    st.write("Year:" YEAR)
-    st.write("Introduction For yourself" INTRO)
+    st.write("Name:",NAME)
+    st.write("Age:",AGE)
+    st.write("College:",COLLEGE)
+    st.write("Year:",YEAR)
+    st.write("Introduction For yourself",INTRO)
 
 #Project_Description=st.sidebar.text_input("Project_Description")
 
