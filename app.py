@@ -45,16 +45,19 @@ key = st.secrets["GROQ_API_KEY"]
 Client= Groq(api_key = key)
 
 prompt = level + "level Interview based 5 Questions for this" + role 
+#model iruku....
+OPEN_AI="openai/gpt-oss-120b",
+QWEN_AI="qwen/qwen3.8-27b"
 
-#models = st.sidebar.radio ("AI_MODEL🤖",
-             #           ["openai/gpt-oss-120b",
-                    #     "qwen/qwen3.8-27b"]) 
+models = st.sidebar.radio ("AI_MODEL🤖",
+                       ["OPEN_AI",
+                         "QWEN_AI"]) 
 #button iruku......
 if st.button("Generate reponse"):
   with st.spinner("Loading...🏃🏃"):
     response=Client.chat.completions.create(
      
-      model = "qwen/qwen3.8-27b",
+      model = "models",
     
       messages =[{
         "role":"system",
