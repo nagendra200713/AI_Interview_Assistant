@@ -17,10 +17,19 @@ level=st.selectbox("Level🥷",
 #sidebar
 with st.sidebar.expander("👤 Your Profile", expanded=False):
   st.subheader("personal details")
-  st.text_inupt("Name:"),
-  st.number_input("Age:"),
-  st.text_input("College:"),
-  st.text_input("Introduction For yourself")
+  NAME =st.text_input("Name")
+  AGE=st.number_input("Age")
+  COLLEGE=st.text_input("College")
+  YEAR=st.selectbaox("Year📅",
+                    ["1st","2nd","3rd","4th"])
+  INTRO=st.text_input("Intro")
+
+  if st.button("Save"):
+    st.write("Name:" NAME),
+    st.write("Age:" AGE),
+    st.write("College:" COLLEGE),
+    st.write("Year:" YEAR),
+    st.write("Introduction For yourself" INTRO)
 
 #Project_Description=st.sidebar.text_input("Project_Description")
 
