@@ -2,7 +2,7 @@ import streamlit as st
 from groq import Groq
 
 st.set_page_config(page_title="💛AI_INTERVIEW_ASSIST💛")
-st.title("AI_INTERVIEW_ASSIST💛")
+st.title("AI_INTERVIEW ASSIST💛")
 st.caption ("NagendraKumar")
 #selecbox iruku.... 
 role=st.selectbox("JOB_ROLE😎",
