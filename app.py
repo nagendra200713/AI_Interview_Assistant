@@ -63,7 +63,7 @@ if st.button("Generate reponse"):
        "content":prompt
               }],
     temperature=0.7 )
-  output=st.spinner(response.choices[0].message.content)
+  output=response.choices[0].message.content
   st.write(output)
 
 
