@@ -24,11 +24,11 @@ with st.sidebar.expander("👤 Your Profile", expanded=False):
   #                   ["1st","2nd","3rd","4th"])
   # INTRO=st.text_input("Intro")
   if st.button("Save"):
-    st.write("Name:",Nagendrakumar A)
-    st.write("Age:",19)
-    st.write("College:",Sethu Institue of technology)
-    st.write("Year:",3rd-year)
-    st.write("Introduction For yourself",INTRO)
+    st.write("Name:","Nagendrakumar A")
+    # st.write("Age:",19)
+    # st.write("College:",Sethu Institue of technology)
+    # st.write("Year:",3rd-year)
+    # st.write("Introduction For yourself",INTRO)
 #tap 2 iruku......
 with st.sidebar.expander("📋Project_Description", expanded=False):
   st.subheader("Project_details")
