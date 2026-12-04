@@ -16,7 +16,7 @@ level=st.selectbox("Level🥷",
                     "Advanced"])
 key =st.secrets["GROQ_API_KEY"]
 client=Groq(api_key=key)
-prompt = "Interview based 5 Questions for this"+ role "for", + level
+prompt = "Interview based 5 Questions for this" + role "for", + level
 
 if st.button("Generate reponse"):
   response=client.chat.completions.create(
