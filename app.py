@@ -50,12 +50,12 @@ prompt = level + "level Interview based 5 Questions for this" + role
 models = st.sidebar.radio ("AI_MODEL🤖",
                            ["OPEN_AI",
                             "QWEN_AI"
-                           # "OPEN_AI_1"
+                            "OPEN_AI_1"
                            ]) 
 Model={
   "OPEN_AI":"openai/gpt-oss-120b",
-  "QWEN_AI":"qwen/qwen3.8-27b"
- # "OPEN_AI_1:  "
+  "QWEN_AI":"qwen/qwen3.8-27b",
+  "OPEN_AI_1":"openai/gpt-oss-20b"
   
 }
 #button iruku......
