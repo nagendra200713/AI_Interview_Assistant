@@ -16,20 +16,18 @@ level=st.selectbox("Level🥷",
                     "Advanced"])
 #sidebar tap1 iruku.....
 with st.sidebar.expander("👤 Your Profile", expanded=False):
-  st.subheader("personal details")
-  NAME =st.text_input("Name")
-  AGE=st.text_input("Age")
-  COLLEGE=st.text_input("College")
-  YEAR=st.selectbox("Year📅",
-                    ["1st","2nd","3rd","4th"])
-  INTRO=st.text_input("Intro")
-  
-
+  # st.subheader("personal details")
+  # NAME =st.text_input("Name")
+  # AGE=st.text_input("Age")
+  # COLLEGE=st.text_input("College")
+  # YEAR=st.selectbox("Year📅",
+  #                   ["1st","2nd","3rd","4th"])
+  # INTRO=st.text_input("Intro")
   if st.button("Save"):
-    st.write("Name:",NAME)
-    st.write("Age:",AGE)
-    st.write("College:",COLLEGE)
-    st.write("Year:",YEAR)
+    st.write("Name:",Nagendrakumar A)
+    st.write("Age:",19)
+    st.write("College:",Sethu Institue of technology)
+    st.write("Year:",3rd-year)
     st.write("Introduction For yourself",INTRO)
 #tap 2 iruku......
 with st.sidebar.expander("📋Project_Description", expanded=False):
