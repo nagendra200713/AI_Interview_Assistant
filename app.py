@@ -16,21 +16,25 @@ level=st.selectbox("Level🥷",
                     "Advanced"])
 #sidebar tap1 iruku.....
 with st.sidebar.expander("👤 Your Profile", expanded=False):
-    st.write("Intro: Hi Everyone ")
-    st.write("Name:Nagendrakumar A")
-    st.write("Age:19")
-    st.write("College:Sethu Institue of technology")
-    st.write("Year:3rd-year")
+   
+  st.write("Name:Nagendrakumar A")
+  st.write("Age:19")
+  st.write("College:Sethu Institue of technology")
+  st.write("Year:3rd-year")
+  st.write("Intro:")
+  st.write("""Hello, my name is Nagendrakumar A.
+I am currently pursuing my 3rd year B.Tech in Artificial Intelligence and Data Science at Sethu Institute of Technology.""")
   
 #tap 2 iruku......
 with st.sidebar.expander("📋Project_Description", expanded=False):
-  st.subheader("Project_details")
-  Project_Title=st.text_input("Project_title")
-  Explanation=st.text_input("Explain your project")
-  if st.button("Submit"):
-  # st.success("Done ✅") 
-    st.write("Title:", Project_Title)
-    st.write("Explanation", Explanation)
+  st.write("Title:")
+  st.write(" AI_INTERVIEW ASSISTANT")
+  st.write("Explanation:")
+  st.write("""AI Interview Assistant is an AI-powered application designed to help students prepare for job interviews.
+It generates interview questions based on the user's profile, skills, and project details.
+It uses AI models such as OpenAI and Qwen to provide intelligent answers and feedback.
+It helps users improve their technical knowledge, communication skills, and interview confidence.""")
+  
   #api_key iruku .......
 key = st.secrets["GROQ_API_KEY"]
 Client= Groq(api_key = key)
