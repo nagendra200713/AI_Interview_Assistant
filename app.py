@@ -1,4 +1,4 @@
-import streamlit as st
+timport streamlit as st
 from groq import Groq
 
 st.set_page_config(page_title="💛AI_INTERVIEW_ASSIST💛")
@@ -58,7 +58,8 @@ if st.button("Generate reponse"):
   with st.spinner("Loading...🏃🏃"):
     response=Client.chat.completions.create(
      
-      model = "openai/gpt-oss-120b",
+      model =models
+      
     
       messages =[{
         "role":"system",
