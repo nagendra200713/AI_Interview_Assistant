@@ -66,7 +66,7 @@ if st.button("Generate reponse"):
         "content":"you are the 10 years experienced technical interviewer"
     },
                {
-         "role":"system",
+         "role":"user",
          "content":prompt
               }],
       temperature=0.7 )
