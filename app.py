@@ -46,15 +46,15 @@ Client= Groq(api_key = key)
 
 prompt = level + "level Interview based 5 Questions for this" + role 
 
-models = st.sidebar.radio ("AI_MODEL🤖",
-                        ["openai/gpt-oss-120b",
-                         "qwen/qwen3.8-27b"]) 
+#models = st.sidebar.radio ("AI_MODEL🤖",
+             #           ["openai/gpt-oss-120b",
+                    #     "qwen/qwen3.8-27b"]) 
 #button iruku......
 if st.button("Generate reponse"):
   with st.spinner("Loading...🏃🏃"):
     response=Client.chat.completions.create(
      
-      model = "models",
+      model = "qwen/qwen3.8-27b",
     
       messages =[{
         "role":"system",
