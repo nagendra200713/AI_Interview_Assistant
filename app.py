@@ -16,7 +16,7 @@ level=st.selectbox("Level🥷",
                     "Advanced"])
 #sidebar
 with st.sidebar.expander("👤 Your Profile", expanded=False):
-st.write.text_input("Name:"),
+st.write.("Name:"),
 st.write("Age:"),
 st.write("College:"),
 st.write("Introduction For yourself")
