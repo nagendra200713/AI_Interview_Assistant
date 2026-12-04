@@ -47,7 +47,10 @@ prompt = level + "level Interview based 5 Questions for this" + role
 
 if st.button("Generate reponse"):
   response=client.chat.completions.create(
-    model = "openai/gpt-oss-120b",
+    model = st.selectbox ("AI_MODEL🤖",
+                          ["openai/gpt-oss-120b",
+                          ""])
+    
     messages =[{
       "role":"system",
       "content":"you are the 10 years experienced technical interviewer"
