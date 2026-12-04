@@ -1,4 +1,4 @@
-timport streamlit as st
+Wtimport streamlit as st
 from groq import Groq
 
 st.set_page_config(page_title="💛AI_INTERVIEW_ASSIST💛")
@@ -58,9 +58,9 @@ if st.button("Generate reponse"):
   with st.spinner("Loading...🏃🏃"):
     response=Client.chat.completions.create(
      
-      model =models
+      model =models,
       
-    
+ # Ai content iruku 😒🙄  
       messages =[{
         "role":"system",
         "content":"you are the 10 years experienced technical interviewer"
