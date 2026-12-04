@@ -14,7 +14,7 @@ level=st.selectbox("Level🥷",
                    ["Beginner",
                     "Intermediate",
                     "Advanced"])
-PROFILE=st.sidebar.text_input ("Name:") 
+# PROFILE=st.sidebar.text_input ("Name:") 
                 
 client=Groq(api_key=key)
 prompt = level + "level Interview based 5 Questions for this" + role 
