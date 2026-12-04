@@ -4,7 +4,7 @@ from groq import Groq
 st.set_page_config(page_title="💛AI_INTERVIEW_ASSIST💛")
 st.title("💛AI_INTERVIEW_ASSIST💛")
 st.caption ("NagendraKumar")
-#selecbox 
+#selecbox iruku.... 
 role=st.selectbox("JOB_ROLE😎",
                   ["Python devloper",
                    "Java developer",
@@ -14,7 +14,7 @@ level=st.selectbox("Level🥷",
                    ["Beginner",
                     "Intermediate",
                     "Advanced"])
-#sidebar tap1 
+#sidebar tap1 iruku.....
 with st.sidebar.expander("👤 Your Profile", expanded=False):
   st.subheader("personal details")
   NAME =st.text_input("Name")
@@ -31,7 +31,7 @@ with st.sidebar.expander("👤 Your Profile", expanded=False):
     st.write("College:",COLLEGE)
     st.write("Year:",YEAR)
     st.write("Introduction For yourself",INTRO)
-#tap 2
+#tap 2 iruku......
 with st.sidebar.expander("📋Project_Description", expanded=False):
   st.subheader("Project_details")
   Project_Title=st.text_input("Project_title")
@@ -40,11 +40,12 @@ with st.sidebar.expander("📋Project_Description", expanded=False):
   # st.success("Done ✅") 
     st.write("Title:", Project_Title)
     st.write("Explanation", Explanation)
-  
+  #api_key iruku .......
 key = st.secrets["GROQ_API_KEY"]
 Client= Groq(api_key = key)
 
 prompt = level + "level Interview based 5 Questions for this" + role 
+
 model = st.radio ("AI_MODEL🤖",
                         ["openai/gpt-oss-120b",
                          "qwen/qwen3.8-27b"]) 
