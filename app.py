@@ -58,7 +58,7 @@ if st.button("Generate reponse"):
   with st.spinner("Loading...🏃🏃"):
     response=Client.chat.completions.create(
      
-      model = "models",
+      model = "openai/gpt-oss-120b",
     
       messages =[{
         "role":"system",
