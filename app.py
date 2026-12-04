@@ -48,7 +48,7 @@ prompt = level + "level Interview based 5 Questions for this" + role
 
 
 if st.button("Generate reponse"):
-  response=client.chat.completions.create(
+  response=Client.chat.completions.create(
    # models = st.sidebar.radio ("AI_MODEL🤖",
                          # ["openai/gpt-oss-120b",
                         #  "qwen/qwen3.8-27b"])
