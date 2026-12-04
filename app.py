@@ -52,7 +52,7 @@ if st.button("Generate reponse"):
    # models = st.sidebar.radio ("AI_MODEL🤖",
                          # ["openai/gpt-oss-120b",
                         #  "qwen/qwen3.8-27b"])
-    model = "openai/gpt-oss-120b"
+    model = "openai/gpt-oss-120b",
     
     messages =[{
       "role":"system",
