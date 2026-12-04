@@ -16,11 +16,12 @@ level=st.selectbox("Level🥷",
                     "Advanced"])
 #sidebar
 with st.sidebar.expander("👤 Your Profile", expanded=False):
-  
-NAME=st.sidebar.text_input ("Name:"),
-AGE=st.sidebar.number_input("Age"),
-COLLEGE=st.sidebar.text_input("College")
-Project_Description=st.sidebar.text_input("Project_Description")
+st.write.text_input("Name:"),
+st.write("Age:"),
+st.write("College:"),
+st.write("Introduction For yourself")
+
+#Project_Description=st.sidebar.text_input("Project_Description")
 
 Client= Groq(api_key=my_key)
 
