@@ -48,15 +48,13 @@ prompt = level + "level Interview based 5 Questions for this" + role
 
 
 if st.button("Generate reponse"):
-  
-  with  st.spinner ("Loading.....')                    
   response=Client.chat.completions.create(
    # models = st.sidebar.radio ("AI_MODEL🤖",
                          # ["openai/gpt-oss-120b",
-                        #  "qwen/qwen3.8-27b"])
-    model = "openai/gpt-oss-120b",
+                        #  "qwen/qwen3.8-27b"]) 
+   model = "openai/gpt-oss-120b",
     
-    messages =[{
+   messages =[{
       "role":"system",
       "content":"you are the 10 years experienced technical interviewer"
     },
@@ -66,7 +64,9 @@ if st.button("Generate reponse"):
               }],
     temperature=0.7 )
   output=response.choices[0].message.content
-  st.write(output)
+with st.spinner("Loading...🏃🏃):
+                
+                st.write(output)
 
 
 
