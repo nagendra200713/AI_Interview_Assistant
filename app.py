@@ -46,7 +46,7 @@ Client= Groq(api_key = key)
 
 prompt = level + "level Interview based 5 Questions for this" + role 
 
-model = st.radio ("AI_MODEL🤖",
+model = st.sidebar.radio ("AI_MODEL🤖",
                         ["openai/gpt-oss-120b",
                          "qwen/qwen3.8-27b"]) 
 
