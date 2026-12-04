@@ -54,7 +54,7 @@ if st.button("Generate reponse"):
   with st.spinner("Loading...🏃🏃"):
     response=Client.chat.completions.create(
      
-      model = models,
+      model = "models",
     
       messages =[{
         "role":"system",
