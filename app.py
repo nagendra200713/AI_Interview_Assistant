@@ -17,11 +17,12 @@ level=st.selectbox("Level🥷",
 #sidebar tap1 iruku.....
 with st.sidebar.expander("👤 Your Profile", expanded=False):
    
-  st.write("Name:Nagendrakumar A")
-  st.write("Age:19")
-  st.write("College:Sethu Institue of technology")
-  st.write("Year:3rd-year")
-  st.write("Intro:")
+  st.write("Name:Nagendrakumar A 😁")
+  st.write("Age:19 😎")
+  st.write("College:")
+  st.write("Sethu Institue of technology 😒")
+  st.write("Year:3rd-year 😒")
+  st.write("Intro: 👌")
   st.write("""Hello, my name is Nagendrakumar A.
 I am currently pursuing my 3rd year B.Tech in Artificial Intelligence and Data Science at Sethu Institute of Technology.""")
   
