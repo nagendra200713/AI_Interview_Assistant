@@ -14,10 +14,11 @@ level=st.selectbox("Level🥷",
                    ["Beginner",
                     "Intermediate",
                     "Advanced"])
-tap:1=st.sidebar.selectbox("PROFILE",
-                 ["Name",
-                 "No_Year",
-                 "Collage_Name"])
+PROFILE=st.selectbox("PROFILE", 
+                 [ " st.sidebar.text_input ("Name:") "])
+                 # [,
+                 # "No_Year",
+                 # "Collage_Name"])
 key =st.secrets["GROQ_API_KEY"]
 client=Groq(api_key=key)
 prompt = level + "level Interview based 5 Questions for this" + role 
