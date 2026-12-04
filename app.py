@@ -49,12 +49,13 @@ prompt = level + "level Interview based 5 Questions for this" + role
 
 models = st.sidebar.radio ("AI_MODEL🤖",
                            ["OPEN_AI",
-                            "QWEN_AI", 
-                            "OPEN_AI_1" ]) 
+                            "QWEN_AI"
+                           # "OPEN_AI_1"
+                           ]) 
 Model={
   "OPEN_AI:openai/gpt-oss-120b",
-  "QWEN_AI:qwen/qwen3.8-27b",
-  "OPEN_AI_1:  "
+  "QWEN_AI:qwen/qwen3.8-27b"
+ # "OPEN_AI_1:  "
   
 }
 #button iruku......
@@ -62,7 +63,7 @@ if st.button("Generate reponse"):
   with st.spinner("Loading...🏃🏃"):
     response=Client.chat.completions.create(
      
-      model =Model[models],
+      model =models[Model],
       
  # Ai content iruku 😒🙄  
       messages =[{
