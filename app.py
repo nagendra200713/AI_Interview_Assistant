@@ -37,7 +37,9 @@ with st.sidebar.expander("📋Project_Description", expanded=False):
   Project_Title=st.text_input("Project_title")
   Explanation=st.text_input("Explain your project")
 
-if st.button("Save"):
+# if st.button("Save"):
+  
+  
 #  st.write("Title:", Project_Title)
  # st.write("Explanation", Explanation)
   
