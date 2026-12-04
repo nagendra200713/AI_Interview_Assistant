@@ -4,7 +4,7 @@ from groq import Groq
 st.set_page_config(page_title="💛AI_INTERVIEW_ASSIST💛")
 st.title("💛AI_INTERVIEW_ASSIST💛")
 st.caption ("NagendraKumar")
-
+#selecbox 
 role=st.selectbox("JOB_ROLE😎",
                   ["Python devloper",
                    "Java developer",
@@ -14,7 +14,9 @@ level=st.selectbox("Level🥷",
                    ["Beginner",
                     "Intermediate",
                     "Advanced"])
-
+#sidebar
+with st.sidebar.expander("👤 Your Profile", expanded=False):
+  
 NAME=st.sidebar.text_input ("Name:"),
 AGE=st.sidebar.number_input("Age"),
 COLLEGE=st.sidebar.text_input("College")
